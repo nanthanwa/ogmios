@@ -1,0 +1,15 @@
+{{ $host := print (.Get "network") ".cardanoscan.io" }}
+{{ if eq (.Get "network") "mainnet" }}
+  {{ $host = "cardanoscan.io" }}
+{{ end }}
+
+<tr>
+  <td>Last <i>{{ .Get "era" }}</i> block</td>
+  {{ if eq (.Get "blockNumber") "N/A" }}
+  <td>{{ .Get "blockNumber" }}</td>
+  {{ else }}
+  <td><small><a target="_blank" href="https://{{$host}}/block/{{ .Get "blockNumber" }}">{{ .Get "blockNumber" }} <i style="font-size: 0.8rem;" class="fas fa-external-link-alt"></i></a></small></td>
+  {{ end }}
+  <td><small><code>{{ .Get "slotNumber" }}</code></small></td>
+  <td><small><code>{{ .Get "headerHash" }}</code></small></td>
+</tr>

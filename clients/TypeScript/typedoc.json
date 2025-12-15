@@ -1,0 +1,17 @@
+{
+  "theme": "./docs/theme",
+  "out": "../../docs/static/typescript/api",
+  "excludeInternal": true,
+  "toc": [""],
+  "categorizeByGroup": true,
+  "categoryOrder": [
+    "Constructor",
+    "Connection",
+    "ChainSynchronization",
+    "LedgerStateQuery",
+    "TransactionSubmission",
+    "MempoolMonitoring",
+    "Helper",
+    "*"
+  ]
+}

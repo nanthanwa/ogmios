@@ -1,0 +1,15 @@
+{{ partial "header.html" . }}
+{{ partial "asyncapi-header.html" . }}
+<script>
+  AsyncApiStandalone.render({
+    schema: {
+      url: '/api/{{ .Page.File.BaseFileName }}/specification.yaml',
+    },
+    config: {
+      show: {
+        messages: false
+      },
+    },
+  }, document.getElementById('asyncapi'));
+</script>
+{{ partial "footer.html" . }}

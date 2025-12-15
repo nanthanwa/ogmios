@@ -1,0 +1,49 @@
+_config: !include "../../.hpack.config.yaml"
+
+name:                ouroboros-network-ogmios
+version:             0.0.0
+github:              "cardanosolutions/ogmios"
+license:             MPL-2.0
+author:              "KtorZ <matthias.benkort@gmail.com>"
+maintainer:          "matthias.benkort@gmail.com"
+copyright:           "2020-2021 KtorZ"
+description:         Please see the README on GitHub at <https://github.com/cardanosolutions/ogmios/tree/master/server/modules/ouroboros-network-ogmios>
+synopsis:            Utilities to build a cardano client using the Ouroboros mini-protocols
+category:            Cardano
+
+extra-source-files:
+- LICENSE
+- README.md
+- CHANGELOG.md
+
+dependencies:
+- base >= 4.7 && < 5
+
+default-extensions: *default-extensions
+
+library:
+  source-dirs: src
+  ghc-options: *ghc-options-lib
+  dependencies:
+    - aeson
+    - bytestring
+    - cardano-ledger-byron
+    - cardano-slotting
+    - cborg
+    - containers
+    - contra-tracer
+    - io-classes
+    - iohk-monitoring
+    - network-mux
+    - ouroboros-consensus
+    - ouroboros-consensus-diffusion
+    - ouroboros-consensus-cardano
+    - ouroboros-network
+    - ouroboros-network-api
+    - ouroboros-network-framework
+    - ouroboros-network-protocols
+    - typed-protocols
+    - typed-protocols-stateful
+    - typed-protocols-cborg
+  build-tools:
+  - hspec-discover

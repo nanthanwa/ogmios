@@ -1,0 +1,1 @@
+{"jsonrpc":"2.0","method":"acquireMempool","result":{"acquired":"mempool","slot":15},"id":null}
